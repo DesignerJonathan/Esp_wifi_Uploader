@@ -1,0 +1,26 @@
+# Arduino
+*.elf
+*.bin
+*.hex
+*.o
+*.a
+*.d
+*.map
+*.lst
+*.sym
+*.cp
+*.pgm
+*.s
+*.srec
+*.sr
+
+# ESP32
+sdkconfig
+sdkconfig.old
+build/
+.pio/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
