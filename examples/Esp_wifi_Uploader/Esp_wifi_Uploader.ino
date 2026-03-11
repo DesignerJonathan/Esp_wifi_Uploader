@@ -1,7 +1,7 @@
 #include <EspWifiUploader.h>
 
 // —— Wi-Fi OTA Update Settings ——
-const char* ap_ssid     = "FIFEX-RFIDREADER";   // Base SSID
+const char* ap_ssid     = "Esp-whatever";   // Base SSID
 const char* ap_password = "letmein123";    // Password for AP
 
 EspWifiUploader uploader(ap_ssid, ap_password);
