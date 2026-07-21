@@ -40,3 +40,25 @@ void loop() {
 - Modern, responsive Web UI.
 - Progress bar for upload status.
 - Automatic reboot after successful update.
+
+## AsyncWebServer variant
+
+For projects that already use `ESPAsyncWebServer`, use the side-by-side
+`EspWifiUploaderAsync` class. It registers the uploader on the existing
+server, so it does not create a second server or replace the application's
+root route:
+
+```cpp
+#include <EspWifiUploaderAsync.h>
+
+AsyncWebServer server(80);
+EspWifiUploaderAsync uploader(server);
+
+void setup() {
+  uploader.begin();
+  server.begin();
+}
+```
+
+The update page is available at `/firmware` and the firmware upload endpoint
+is `/update`.
